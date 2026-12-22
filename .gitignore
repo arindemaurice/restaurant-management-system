@@ -1,0 +1,16 @@
+.gradle/
+.idea/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+app/google-services.json
+*.iml
+*.apk
+*.aab
+*.ap_
+*.dex
+.DS_Store
+Thumbs.db
